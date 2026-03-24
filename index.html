@@ -17,6 +17,7 @@
                 <li class="nav_item"><a href="#me">Me</a></li>
                 <li class="nav_item"><a href="#proyectos">Project</a></li>
                 <li class="nav_item"><a href="#certificados">Certifications</a></li>
+                <li class="nav_item"><a href="#bussines">Bussines</a></li>
                 <li class="nav_item"><a href="#cv">CV</a></li>
                 <li class="nav_item"><a href="#contacto">Contact</a></li>
             </ul>
@@ -30,26 +31,132 @@
     <div class="contenedor_titulo">
         <h1 class="titulo">Pablo Soberanis <br>
         </h1>
-        <h3>Estudiante de IA | WEB</h3>
+        <h3>IA | Automations | Web</h3>
     </div>
 
-    <div class="contenedor_me">
-        <h2 class="subtitulo">Me</h2>
+    <div id="me" class="contenedor_me">
+        <details>
+            <summary>
+                <h2 class="subtitulo">Me</h2>
+            </summary>
+
+            <div class="contenido_desplegable">
+                <p class="me_texto">Mi nombre es Pablo David Soberanis Cetz<br>Proximo Ingeniero en Sistemas Computacionales egresado del Instituto Tecnologico de Mérida</p>
+            </div>
+        </details>
     </div>
 
-    <div class="contenedor_proyecto">
-        <h2 class="subtitulo">Projects</h2>
+    <div id="proyectos" class="contenedor_proyecto">
+        <details>
+            <summary>
+                <h2 class="subtitulo">Projects</h2>
+            </summary>
+
+            <div class="contenido_desplegable">
+                <div class="grid_proyectos">
+                    <div class="tarjeta_proyecto">
+                        <div class="proyecto_info">
+                            <h4>Nombre del Proyecto</h4>
+                            <p>Breve descripción técnica</p>
+                            <a href="#" class="btn_proyecto">Ver Código</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta_proyecto">
+                        <div class="proyecto_info">
+                            <h4>Título del Proyecto</h4>
+                            <p>futbol ia</p>
+                            <a href="#" class="btn_proyecto">Ver Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </details>        
     </div>  
         
-    <div class="contenedor_certificados">
-        <h2 class="subtitulo">Certifications</h2>
-    </div>
-        
-    <div class="contenedor_cv">
-        <h2 class="subtitulo">CV</h2>
+    <div id="certificados" class="contenedor_certificados">
+        <details>
+            <summary>
+                <h2 class="subtitulo">Certifications</h2>
+            </summary>
+
+            <div class="contenido_desplegable">
+                <div class="lista_certificados">
+                    <div class="item_certificado">
+                        <div class="cert_info">
+                            <h4>Machine Learning Specialization</h4>
+                            <p>DeepLearning.AI / Coursera</p>
+                        </div>
+                        <div class="cert_fecha">
+                            <span>2024</span>
+                        </div>
+                    </div>
+
+                    <div class="item_certificado">
+                        <div class="cert_info">
+                            <h4>Google Data Analytics</h4>
+                            <p>Google Professional Certificate</p>
+                        </div>
+                        <div class="cert_fecha">
+                            <span>2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </details> 
     </div>
 
-    <footer class="footer">
+    <div id="bussines" class="contenedor_bussines">
+        <details>
+            <summary>
+                <h2 class="subtitulo">Bussines</h2>
+            </summary>
+
+            <div class="contenido_desplegable">
+                <div class="seccion_business">
+                    <div class="card_business perfume">
+                        <div class="overlay_business">
+                            <h4>DOS22</h4>
+                            <p>Perfumes originales al mejor precio</p>
+                            <span class="status">Próximamente Website</span>
+                        </div>
+                    </div>
+
+                    <div class="card_business auto">
+                        <div class="overlay_business">
+                            <h4>SOMA TECH</h4>
+                            <p>Optimización de procesos y flujos de trabajo inteligentes.</p>
+                            <span class="status">En Desarrollo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </details>        
+    </div>
+        
+    <div id="cv" class="contenedor_cv">
+        <details>
+            <summary>
+                <h2 class="subtitulo">CV</h2>
+            </summary>
+
+            <div class="contenido_desplegable">
+                <div class="seccion_cv">
+                    <p>Descargalo en .pdf o .jpg</p>
+                    <div class="botones_cv">
+                        <a href="docs/tu-cv.pdf" target="_blank" class="btn_cv pdf">
+                            Descargar PDF <span>(Recomendado)</span>
+                        </a>
+                        <a href="img/tu-cv.jpg" target="_blank" class="btn_cv jpg">
+                            Descargar JPG
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </details> 
+    </div>
+
+    <footer id="contacto" class="footer">
             <div class="redes_footer">
                 <div class="github">
                     <a href="https://github.com/pablosoberanisc" target="_blank">
